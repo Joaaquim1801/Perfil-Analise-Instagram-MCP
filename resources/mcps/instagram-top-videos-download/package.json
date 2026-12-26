@@ -1,0 +1,15 @@
+{
+  "name": "instagram-top-videos-download-mcp",
+  "version": "1.0.0",
+  "description": "MCP que baixa os vídeos mais curtidos de uma conta do Instagram a partir do lista.csv, sem login",
+  "type": "module",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}

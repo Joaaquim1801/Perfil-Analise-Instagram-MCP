@@ -1,0 +1,32 @@
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Material interno
+.docs/
+/resources/docs/
+/resources/prompts/
+
+# Dados gerados: listas, vídeos, transcrições e análises de terceiros
+/resources/videos/
+*.transcricao.txt
+perfil-comunicacao-*.md
+*.part
+
+# Dependências
+node_modules/
+
+# Configuração local do Claude Code
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Logs, sistema e editor
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

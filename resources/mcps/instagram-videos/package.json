@@ -1,0 +1,16 @@
+{
+  "name": "instagram-videos-mcp",
+  "version": "1.0.0",
+  "description": "MCP que lista os vídeos públicos de uma conta do Instagram, sem login, e salva em CSV",
+  "type": "module",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}
